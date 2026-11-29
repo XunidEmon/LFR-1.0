@@ -1,10 +1,10 @@
-const int enA = 9;
-const int in1 = 8;
+const int enA = 5;
+const int in1 = 6;
 const int in2 = 7;
 
-const int enB = 3;
-const int in3 = 5;
-const int in4 = 4;
+const int enB = 10;
+const int in3 = 8;
+const int in4 = 9;
 
 void setup() {
   pinMode(enA, OUTPUT);
