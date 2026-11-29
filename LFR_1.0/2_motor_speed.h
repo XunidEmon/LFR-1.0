@@ -1,6 +1,6 @@
 // ---------- 2. MOTOR SPEED ----------
-#define BASE_SPEED 150
-#define TURN_SPEED 120
+#define BASE_SPEED 100
+#define TURN_SPEED 100
 #define SHARP_SPEED 100
 
 void forward(int l, int r) {
